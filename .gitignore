@@ -1,0 +1,26 @@
+# Environment & secrets (never commit Gemini API keys)
+.env
+.env.*
+*.local
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+.next/
+out/
+target/
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
