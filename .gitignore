@@ -6,6 +6,8 @@
 # Dependencies & build outputs
 node_modules/
 dist/
+dist-electron/
+release/
 build/
 .next/
 out/
